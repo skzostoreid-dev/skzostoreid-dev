@@ -47,6 +47,12 @@ Bagi saya, membangun perangkat lunak bukan sekadar merangkai barisan kode—mela
 
 ---
 
+
+### ✈🔥 Jam Terbang
+[![GitHub Streak](https://demolab.com)](https://git.io/streak-stats)
+
+---
+
 ### 📫 Terhubung dengan Saya
 *   **Website Resmi Toko:** [skzostore.id](https://skzostoreid.netlify.app)
 *   **GitHub Organization:** [SKZO Store ID Developer](https://github.com)
@@ -54,3 +60,4 @@ Bagi saya, membangun perangkat lunak bukan sekadar merangkai barisan kode—mela
 <div align="center">
   <sub>"Memahami manusia lewat psikologi, mencari makna lewat filsafat, dan membangun solusi lewat teknologi."</sub>
 </div>
+
