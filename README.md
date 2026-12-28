@@ -48,7 +48,7 @@ Bagi saya, membangun perangkat lunak bukan sekadar merangkai barisan kode—mela
 ---
 
 ### 📫 Terhubung dengan Saya
-*   **Website Resmi Toko:** [skzostore.id](https://skzostore.id)
+*   **Website Resmi Toko:** [skzostore.id](https://skzostoreid.netlify.app)
 *   **GitHub Organization:** [SKZO Store ID Developer](https://github.com)
 
 <div align="center">
