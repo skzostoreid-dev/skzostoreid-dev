@@ -33,7 +33,7 @@ Bagi saya, membangun perangkat lunak bukan sekadar merangkai barisan kode—mela
 ### 🛠️ Teknologi & Tools yang Digunakan
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev" alt="Tech Stack Muhammad Syafaat" />
+    <img src="https://skillicons.dev/icons?i=js,html,css,wasm" alt="Tech Stack Muhammad Syafaat" />
   </a>
 </p>
 
