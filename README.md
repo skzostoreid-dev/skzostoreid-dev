@@ -1,3 +1,8 @@
+
+<div align="center">
+  <img src="https://i.ibb.co.com/JRLK28xD/image-41e42a7f.jpg" alt="Muhammad Syafaat - SKZO Store ID Banner" width="100%" />
+</div>
+
 <div align="center">
   <h1>👋 Halo, Saya Muhammad Syafaat</h1>
   <p><strong>Owner & Developer at SKZO Store ID | Tech, Philosophy & Psychology Enthusiast</strong></p>
