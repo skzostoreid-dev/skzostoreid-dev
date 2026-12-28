@@ -33,7 +33,7 @@ Bagi saya, membangun perangkat lunak bukan sekadar merangkai barisan kode—mela
 ### 🛠️ Teknologi & Tools yang Digunakan
 <p>
 <!-- Bahasa Pemrograman & Styling -->
-<i class="fa-brands fa-html5" title="HTML5"></i>
+<i class="fa-brands fa-html5" title="HTML5">HTML5</i>
 <i class="fa-brands fa-css3-alt" title="CSS3"></i>
 <i class="fa-brands fa-js" title="JavaScript"></i>
 
