@@ -17,7 +17,7 @@ Bagi saya, membangun perangkat lunak bukan sekadar merangkai barisan kode—mela
 
 *   🔭 **Fokus Saat Ini:** Mengembangkan ekosistem digital **SKZO Store ID** & membangun aplikasi pemutar media **Zotune**.
 *   📚 **Minat & Eksplorasi:** Rekayasa perangkat lunak, filsafat pemikiran, psikologi perilaku pengguna, serta sistem otomasi bisnis.
-*   💼 **Organisasi:** [@skzostoreid-dev](https://github.com) *(sesuaikan jika username organisasi berbeda)*
+*   💼 **Organisasi:** [@skzostoreid-dev](https://github.com) *
 
 ---
 
