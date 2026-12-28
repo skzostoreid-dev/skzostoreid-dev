@@ -32,13 +32,13 @@ Bagi saya, membangun perangkat lunak bukan sekadar merangkai barisan kode—mela
 
 ### 🛠️ Teknologi & Tools yang Digunakan
 <p>
-  <img src="https://shields.io" alt="HTML5" />
-  <img src="https://shields.io" alt="CSS3" />
-  <img src="https://shields.io" alt="JavaScript" />
-  <img src="https://shields.io" alt="Tailwind CSS" />
-  <img src="https://shields.io" alt="Kotlin" />
-  <img src="https://shields.io" alt="Firebase" />
-  <img src="https://shields.io" alt="Netlify" />
+  <img src="https://jsdelivr.net" width="40" height="40" alt="HTML5" />
+  <img src="https://jsdelivr.net" width="40" height="40" alt="CSS3" />
+  <img src="https://jsdelivr.net" width="40" height="40" alt="JavaScript" />
+  <img src="https://jsdelivr.net" width="40" height="40" alt="Tailwind CSS" />
+  <img src="https://jsdelivr.net" width="40" height="40" alt="Kotlin" />
+  <img src="https://jsdelivr.net" width="40" height="40" alt="Firebase" />
+  <img src="https://jsdelivr.net" width="40" height="40" alt="Netlify" />
 </p>
 
 ---
