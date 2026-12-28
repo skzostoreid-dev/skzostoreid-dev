@@ -32,13 +32,24 @@ Bagi saya, membangun perangkat lunak bukan sekadar merangkai barisan kode—mela
 
 ### 🛠️ Teknologi & Tools yang Digunakan
 <p>
-  <img src="https://jsdelivr.net" width="40" height="40" alt="HTML5" />
-  <img src="https://jsdelivr.net" width="40" height="40" alt="CSS3" />
-  <img src="https://jsdelivr.net" width="40" height="40" alt="JavaScript" />
-  <img src="https://jsdelivr.net" width="40" height="40" alt="Tailwind CSS" />
-  <img src="https://jsdelivr.net" width="40" height="40" alt="Kotlin" />
-  <img src="https://jsdelivr.net" width="40" height="40" alt="Firebase" />
-  <img src="https://jsdelivr.net" width="40" height="40" alt="Netlify" />
+<!-- Bahasa Pemrograman & Styling -->
+<i class="fa-brands fa-html5" title="HTML5"></i>
+<i class="fa-brands fa-css3-alt" title="CSS3"></i>
+<i class="fa-brands fa-js" title="JavaScript"></i>
+
+<!-- Android & Mobile -->
+<i class="fa-brands fa-android" title="Android / Kotlin"></i>
+
+<!-- Version Control & Repository -->
+<i class="fa-brands fa-git-alt" title="Git"></i>
+<i class="fa-brands fa-github" title="GitHub"></i>
+
+<!-- Cloud, Database & Tools Tambahan (Ikon Umum) -->
+<i class="fa-solid fa-fire" title="Firebase"></i>
+<i class="fa-solid fa-cloud-arrow-up" title="Netlify / Cloud Hosting"></i>
+<i class="fa-solid fa-robot" title="Google AI Studio"></i>
+<i class="fa-solid fa-code" title="Code Editor"></i>
+
 </p>
 
 ---
@@ -57,3 +68,5 @@ Bagi saya, membangun perangkat lunak bukan sekadar merangkai barisan kode—mela
 <div align="center">
   <sub>"Memahami manusia lewat psikologi, mencari makna lewat filsafat, dan membangun solusi lewat teknologi."</sub>
 </div>
+
+  <link rel="stylesheet" href="https://cloudflare.com" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
