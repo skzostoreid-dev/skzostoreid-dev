@@ -49,7 +49,7 @@ Bagi saya, membangun perangkat lunak bukan sekadar merangkai barisan kode—mela
 
 
 ### ✈🔥 Jam Terbang
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=" alt="GitHub Streak" /></a>
+<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=skzostoreid-dev" alt="GitHub Streak" /></a>
 
 ---
 
