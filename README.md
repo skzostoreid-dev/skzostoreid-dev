@@ -41,7 +41,7 @@ Bagi saya, membangun perangkat lunak bukan sekadar merangkai barisan kode—mela
 ---
 
 ### 📌 Proyek Utama
-*   🌐 **[SKZO Store ID Web](https://skzostore.id)** — Platform utama layanan toko, katalog paket, dan sistem pengecekan status invoice pelanggan.
+*   🌐 **[SKZO Store ID Web](https://skzostoreid.netlify.app)** — Platform utama layanan toko, katalog paket, dan sistem pengecekan status invoice pelanggan.
 *   📊 **SKZO Order & Admin Dashboard** — Sistem pencatatan pesanan dan laporan pendapatan *real-time* berbasis cloud Firebase.
 *   🎵 **Zotune** — Aplikasi pemutar musik dan video ringan untuk Android dengan antarmuka modern.
 
